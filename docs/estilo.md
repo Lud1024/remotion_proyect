@@ -1,16 +1,19 @@
 # Manual de estilo · Ciencia y Datos
 
 ## Identidad
-Documental ilustrado sin anfitrión. La acción explica la narración: puerto, barcos, intercambio de papiros, investigación de Eratóstenes, incendio, deterioro y reflexión. Las reconstrucciones son esquemáticas, no reproducciones arqueológicas. Azul petróleo, ámbar, terracota, cian discreto; contraste alto, tipografía clara, texturas vectoriales, profundidad por capas y movimiento de cámara continuo. No reutilizar estética bíblica ni personajes de SHALÓM.
+Documental animado sin presentador. La narración es voz en off. Los acontecimientos, objetos, mapas e ilustraciones ocupan la pantalla. Azul petróleo, ámbar, terracota y cian como sistema de color. Las reconstrucciones históricas y cartográficas son estilizadas, los diagramas científicos explicativos, no representaciones arqueológicas ni métricas exactas.
 
-## Movimiento
-Funciones deterministas del fotograma, sin temporizadores. Desplazamiento y zoom suaves, agua y barcos en movimiento, partículas, cambios de iluminación, acciones explicativas, fundidos de 18 fotogramas. Las personas son extras históricos, nunca narradores. Los esquemas científicos son conceptuales, no mediciones a escala.
+## Apertura y montaje
+Nada de una portada estática: la historia arranca en el primer fotograma. Seis planos en el primer bloque: biblioteca, archivo, ciencia, mesa, universo y pérdida. Visuals.tsx define planos secundarios en los 16 bloques; cambios cada 2–5 s aproximadamente, acercamientos, desplazamientos, partículas y cortes breves oscurecidos. No se recorta ni acelera la voz. Las pausas añadidas permiten respirar a la imagen, se reduce la pausa adicional cuando la grabación ya contiene un silencio largo.
 
-## Montaje
-story.json contiene los 16 bloques: inicio y fin en el audio original, pausa añadida, título, texto de referencia y escena. timeline.ts convierte segundos a fotogramas y conserva velocidad y orden. Los cortes se situaron en ventanas de baja energía detectadas con ffmpeg; no son una alineación semántica o fonética verificada. El total incorpora un cierre de dos segundos. Ajustar la correspondencia entre texto y voz antes de exportar.
+## Subtítulos
+Captions.tsx: bloques de hasta cuatro palabras (corte adicional por longitud, puntuación y pausas), fondo semitransparente, palabra actual cian, palabras clave doradas al llegar a su marca, escala sutil, márgenes seguros para interfaz móvil. captions.json contiene tiempos relativos al audio fuente y se traduce al tiempo de montaje mediante timeline.ts. No aparecen en las pausas. La estimación actual usa guion y silencios, no marcas fonéticas reconocidas. Para nuevos episodios generar marcas por palabra a partir del audio real y revisar manualmente.
 
-## Próximos capítulos
-Conservar el patrón de timeline y los componentes gráficos generales; crear ilustraciones específicas por tema. Sustituir story.json, paleta y escenas. Mantener el formato vertical, los márgenes y la narración en off. No copiar audios de episodios anteriores. Validar con transcripción por palabra y revisión visual; producir música y efectos independientes, con mezcla que priorice la voz.
+## Sonido
+Soundscape.tsx: cama armónica original de 12 s en bucle, acento sonoro original de 1.2 s en momentos seleccionados; volumen bajo con subida durante pausas. MP3 original intacto. No se ha verificado sonoridad integrada de la mezcla renderizada.
 
-## Estado de esta versión
-Código de composición y escenas ilustradas publicado. MP3 original incorporado y narración activada por defecto, subtítulos aproximados desactivados, música y efectos todavía no incorporados, compilación y render pendientes de comprobación.
+## Reutilización
+Conservar timeline.ts, Captions.tsx, la organización de planos y el diseño de mezcla. Separar los datos de cada episodio, cambiar escenarios y paletas por temática. No reutilizar personajes de SHALÓM ni audios anteriores. Los planos de detalle y las ilustraciones SVG son deterministas. Revisar audio, subtítulos, encuadres, duración, marcas narrativas y render antes de publicar.
+
+## Validación y límites
+qa/audio-timing.json registra silencios medidos con FFmpeg, los cortes y la huella del audio se verifican con qa:timing. La sincronización de las palabras y los sucesos no tiene certificación fonética ni revisión completa en Studio. tools/align-captions.py produce un candidato por reconocimiento local para revisión. No se ha renderizado el video completo en esta sesión.

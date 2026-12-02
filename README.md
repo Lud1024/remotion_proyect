@@ -1,14 +1,19 @@
-# Ciencia y Datos · Episodio 001
-Documental animado vertical sobre la Biblioteca de Alejandría. Voz en off; no hay robot ni presentador. Ilustración SVG procedimental y montaje determinista en Remotion.
+# Ciencia y Datos · 001 — La Biblioteca de Alejandría
+
+Documental vertical animado, narración fuera de cámara y sin robot. Segunda dirección artística: apertura en seis planos, montaje de detalle, archivo, cartografía esquemática, diagramas, fuego y pérdida del conocimiento.
 
 ## Vista previa
 ```sh
-npm install
-npm run dev
+npm ci
+npm run check
 npm run qa:timing
+npm run dev
 ```
-La composición Alejandria tiene 1080 × 1920, 30 fps. La narración original está incluida en `public/audio/alejandria/narration.mp3` y se reproduce por defecto en Studio y en el render. La prop `withAudio` permite silenciarla para revisar la animación. Los subtítulos son provisionales (reparto por bloque, no alineación por palabra); permanecen desactivados por defecto. No publicar como final sin comprobar la correspondencia de cada escena con la voz y validar los subtítulos.
+Composición Alejandria, 1080 × 1920, 30 fps. Audio y subtítulos dinámicos activados por defecto; ambas props permiten desactivarlos. Exportar con `npm run render`.
 
-Para exportar con narración: `npm run render`. No se ha ejecutado el render completo en esta sesión.
+## Estado de sincronización
+El MP3 original tiene 197.799125 s. Los 15 cortes interiores se comprobaron contra silencios medidos a -35 dB; se añaden 10.4 s de pausa y 2 s de cierre. El montaje conserva el audio sin recodificar. Los subtítulos muestran las 488 palabras del guion y 49 énfasis; sus tiempos se estimaron a partir del guion y los silencios del MP3, no de reconocimiento fonético. Los microplanos también son dirección editorial estimada. No publicar sin revisar la reproducción audiovisual y la correspondencia de cada palabra y cambio de escena.
 
-Ver docs/estilo.md.
+Para refinar con reconocimiento local: instalar `faster-whisper` y ejecutar `python tools/align-captions.py` (requiere descargar el modelo small). Genera un candidato de revisión en qa/ sin sobrescribir la línea temporal. No se ha realizado render completo en esta sesión.
+
+Ver [manual de estilo](docs/estilo.md).
