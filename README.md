@@ -1,3 +1,3 @@
 # Ciencia y Datos
 
-Proyecto de animación educativa con Remotion.
+Motor de animación reutilizado de la producción original.
