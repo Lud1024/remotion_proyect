@@ -13,4 +13,4 @@ story.json contiene los 16 bloques: inicio y fin en el audio original, pausa añ
 Conservar el patrón de timeline y los componentes gráficos generales; crear ilustraciones específicas por tema. Sustituir story.json, paleta y escenas. Mantener el formato vertical, los márgenes y la narración en off. No copiar audios de episodios anteriores. Validar con transcripción por palabra y revisión visual; producir música y efectos independientes, con mezcla que priorice la voz.
 
 ## Estado de esta versión
-Código de composición y escenas ilustradas publicado. MP3 pendiente de copiar al repositorio, subtítulos aproximados desactivados, música y efectos todavía no incorporados, compilación y render pendientes de comprobación.
+Código de composición y escenas ilustradas publicado. MP3 original incorporado y narración activada por defecto, subtítulos aproximados desactivados, música y efectos todavía no incorporados, compilación y render pendientes de comprobación.

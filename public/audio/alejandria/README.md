@@ -1,1 +1,1 @@
-Colocar el MP3 original adjuntado por el autor en esta carpeta con el nombre narration.mp3. No modificar la velocidad ni recodificar. El montaje usa segmentos del mismo archivo.
+El archivo narration.mp3 es el MP3 original de ElevenLabs subido por el autor a main: ElevenLabs_2026-12-02T14_49_41_Kate 1 - Warm, Close and Natural_pvc_s50_sim75_v4.mp3. Se reutiliza el mismo blob de Git, sin recodificar ni alterar la velocidad. El montaje usa segmentos del mismo archivo.
