@@ -1,118 +1,118 @@
 [
   [
     0,
-    18.1,
+    18.114,
     0.8,
     "El conocimiento perdido",
     "Imagina que todos los conocimientos de la humanidad estuvieran reunidos en un solo lugar. Los descubrimientos de los científicos, las ideas de los filósofos, los secretos de la medicina y las observaciones del universo. Y ahora, imagina perder gran parte de ese conocimiento para siempre.",
     "scroll"
   ],
   [
-    18.1,
-    26.4,
+    18.114,
+    26.381,
     0.9,
     "La Biblioteca de Alejandría",
     "Hace más de dos mil años, en Egipto, existió un lugar que intentó hacer realidad aquella ambición. La Biblioteca de Alejandría.",
     "city"
   ],
   [
-    26.4,
-    42.1,
+    26.381,
+    42.076,
     0.6,
     "Siglo III antes de Cristo",
     "Todo comenzó alrededor del siglo tercero antes de Cristo, cuando los gobernantes de Egipto quisieron convertir Alejandría en uno de los mayores centros intelectuales del mundo. Pero no se conformaron con construir una biblioteca. Querían reunir todos los textos que pudieran conseguir.",
     "library"
   ],
   [
-    42.1,
-    48,
+    42.076,
+    47.892,
     0.5,
     "Un método peculiar",
     "Y para lograrlo, según un relato antiguo, utilizaron un método bastante peculiar.",
     "ship"
   ],
   [
-    48,
-    61.1,
+    47.892,
+    61.117,
     0.6,
     "Los libros de los barcos",
     "Cuando un barco llegaba al puerto de Alejandría, los libros que transportaba podían ser confiscados y llevados a la biblioteca. Allí eran copiados cuidadosamente por escribas.",
     "ship"
   ],
   [
-    61.1,
-    68.8,
+    61.117,
+    68.755,
     1,
     "Originales por copias",
     "Pero lo sorprendente es que, según aquel relato, los propietarios no recuperaban sus libros originales. Recibían las copias. La biblioteca se quedaba con los originales.",
     "copy"
   ],
   [
-    68.8,
-    84.5,
+    68.755,
+    84.531,
     0.6,
     "Una colección incalculable",
     "Aunque las fuentes antiguas hablan de cientos de miles de rollos de papiro, actualmente nadie conoce con certeza el tamaño de aquella colección. Pero su verdadero valor no estaba únicamente en la cantidad de libros. Estaba en las personas que trabajaban allí.",
     "library"
   ],
   [
-    84.5,
-    97.1,
+    84.531,
+    97.099,
     0.7,
     "Eratóstenes",
     "Por ejemplo, uno de sus directores, Eratóstenes, consiguió calcular el tamaño de la Tierra hace más de dos mil años. Sin satélites. Sin fotografías desde el espacio. Y sin necesidad de viajar alrededor del planeta.",
     "earth"
   ],
   [
-    97.1,
-    108.5,
+    97.099,
+    108.526,
     1.2,
     "El tamaño de la Tierra",
     "Utilizando la diferencia entre las sombras proyectadas por el Sol en dos ciudades y la distancia que las separaba, estimó la circunferencia terrestre. Y obtuvo un resultado sorprendente para su época.",
     "shadow"
   ],
   [
-    108.5,
-    116.3,
+    108.526,
+    116.329,
     0.7,
     "¿Qué ocurrió?",
     "Ahora imagina cuántas otras investigaciones pudieron realizarse en Alejandría. Pero, ¿qué ocurrió con todo aquel conocimiento?",
     "scroll"
   ],
   [
-    116.3,
-    133,
+    116.329,
+    132.949,
     0.8,
     "48 a. C.",
     "En el año cuarenta y ocho antes de Cristo, Julio César se encontraba involucrado en un conflicto militar en Egipto. Durante aquel enfrentamiento, ordenó incendiar barcos en el puerto. El fuego se extendió y, según varios autores antiguos, destruyó una cantidad considerable de textos.",
     "fire"
   ],
   [
-    133,
-    146.65,
+    132.949,
+    146.703,
     0.7,
     "No fue una sola tragedia",
     "Durante siglos se ha contado que aquel incendio acabó con toda la biblioteca. Sin embargo, los historiadores todavía debaten cuánto se perdió realmente. Y es posible que su desaparición no fuera el resultado de una sola tragedia.",
     "ruins"
   ],
   [
-    146.65,
-    158.55,
+    146.703,
+    158.559,
     0.5,
     "El abandono",
     "Los conflictos políticos, la falta de recursos y el abandono pudieron contribuir a su decadencia. Porque, en aquella época, conservar el conocimiento requería algo más que guardar libros.",
     "ruins"
   ],
   [
-    158.55,
-    166.4,
-    0.4,
+    158.559,
+    166.478,
+    0,
     "Papiros frágiles",
     "Los papiros se deterioraban. Y si nadie volvía a copiarlos, sus palabras podían desaparecer para siempre.",
     "scroll"
   ],
   [
-    166.4,
+    166.478,
     182.6,
     0.8,
     "Lo que jamás conoceremos",
@@ -121,7 +121,7 @@
   ],
   [
     182.6,
-    197.799,
+    197.799125,
     0,
     "El conocimiento perdido",
     "La humanidad ha dedicado miles de años a descubrir los secretos del universo. Pero también ha perdido una parte de sus propios descubrimientos. Y probablemente nunca sabremos cuánto.",
