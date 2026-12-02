@@ -13,11 +13,11 @@ export const Episode:React.FC<EpisodeProps>=({withAudio,captions,ambience})=>{
  const shot=continuous?0:Math.floor(sec/3.8),within=continuous?local:local-shot*114;
  const zoom=continuous?1:([1.02,1.18,1.10,1.27][shot%4]+.055*clamp(within/114));
  const dx=continuous?0:[0,-45,45,-25][shot%4],dy=continuous?0:[0,0,-25,35][shot%4];
- const opening=s.id===0;const title=opening?(sec<3.8?'ESTA MEDUSA PUEDE':'REVERTIR SU EDAD'):s.title.toUpperCase();
+ const opening=s.id===0;const hookKind=sec<2.5?'hook':sec<5?'anatomy':'reverse';const visualKind=opening?hookKind:s.kind;const title=opening?(sec<2.5?'ESTA MEDUSA':sec<5?'PUEDE REVERTIR':'SU EDAD'):s.title.toUpperCase();
  const opacity=opening?1:clamp(local/9)*clamp((Math.min(115,d)-local)/12);
  const close=clamp((frame-(TOTAL-60))/35);
  return <AbsoluteFill style={{overflow:'hidden',background:'#061321',fontFamily:'Arial,sans-serif',color:'#f5ffff'}}>
- <AbsoluteFill style={{transform:`translate(${dx}px,${dy}px) scale(${zoom})`,transformOrigin:'50% 48%'}}><Ocean kind={s.kind} frame={local} duration={d}/></AbsoluteFill>
+ <AbsoluteFill style={{transform:`translate(${dx}px,${dy}px) scale(${zoom})`,transformOrigin:'50% 48%'}}><Ocean kind={visualKind} frame={local} duration={d}/></AbsoluteFill>
  <AbsoluteFill style={{background:'linear-gradient(180deg,#02121cb5 0%,transparent 28%,transparent 62%,#02121cce 100%)'}}/>
  <div style={{position:'absolute',left:70,top:135,letterSpacing:4,fontSize:24,fontWeight:800,color:'#9cfbe4'}}>CIENCIA Y DATOS <span style={{color:'#f7d995'}}>/ 002</span></div>
  <div style={{position:'absolute',left:70,right:150,top:218,fontSize:opening?88:58,lineHeight:1.04,fontWeight:900,color:opening?'#f4fffc':'#bdfdee',letterSpacing:-1.5,opacity,textShadow:'0 5px 22px #00131f'}}>{title}</div>

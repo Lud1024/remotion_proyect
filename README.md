@@ -17,3 +17,7 @@ El MP3 original tiene 197.799125 s. Los 15 cortes interiores se comprobaron cont
 Para refinar con reconocimiento local: instalar `faster-whisper` y ejecutar `python tools/align-captions.py` (requiere descargar el modelo small). Genera un candidato de revisión en qa/ sin sobrescribir la línea temporal. No se ha realizado render completo en esta sesión.
 
 Ver [manual de estilo](docs/estilo.md).
+
+## Episodio 002 — La medusa que desafía al envejecimiento
+
+La rama `ciencia-y-datos-episodio-002` conserva Alejandria y añade la composición Medusa. El MP3 original del episodio 002 se adjuntó en ChatGPT pero todavía no está publicado en GitHub: extraer el ZIP de audio facilitado en el chat en la raíz del clon, o colocar el archivo original en `public/audio/medusa/narration.mp3`. Luego ejecutar `npm ci`, `npm run qa:medusa` y `npm run dev`; seleccionar Medusa. Exportar con `npm run render:medusa`. Para una vista visual sin MP3, desactivar `withAudio` en Studio. Las marcas de subtítulos y de acontecimientos son estimadas, no alineación fonética verificada. Consultar `docs/medusa.md`.
