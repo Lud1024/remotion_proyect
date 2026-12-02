@@ -19,7 +19,7 @@ export const Captions:React.FC<{frame:number}>=({frame})=>{
  const scene=scenes.find(s=>frame>=s.start&&frame<s.start+s.frames);
  if(!scene)return null;
  const ms=(scene.sourceStart+frame-scene.start)*1000/FPS;
- const page=pages.find(p=>p.scene===scene.id&&ms>=p.startMs&&ms<p.endMs+90);
+ const page=pages.find(p=>p.scene===scene.id&&ms>=p.startMs&&ms<p.endMs);
  if(!page)return null;
  const active=page.words.findIndex(w=>ms>=w.startMs&&ms<w.endMs);
  const entrance=Math.min(1,Math.max(0,(ms-page.startMs)/100));
