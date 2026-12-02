@@ -7,7 +7,9 @@
     "dev": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts Alejandria out/alejandria.mp4",
     "check": "tsc --noEmit",
-    "qa:timing": "node tools/check-timing.mjs"
+    "qa:timing": "node tools/check-timing.mjs",
+    "render:medusa": "remotion render src/index.ts Medusa out/medusa.mp4",
+    "qa:medusa": "node tools/check-medusa.mjs"
   },
   "dependencies": {
     "@remotion/media": "4.0.539",

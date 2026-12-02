@@ -1,0 +1,234 @@
+[
+  {
+    "start": 0,
+    "end": 7.933775499999999,
+    "pause": 0,
+    "kind": "hook",
+    "title": "Revertir la edad",
+    "text": "Mientras prácticamente todos los animales envejecen, existe una diminuta criatura marina capaz de hacer algo extraordinario."
+  },
+  {
+    "start": 7.933775499999999,
+    "end": 11.512551,
+    "pause": 0.35,
+    "kind": "reverse",
+    "title": "El ciclo puede invertirse",
+    "text": "Regresar a una etapa juvenil de su propia vida."
+  },
+  {
+    "start": 11.512551,
+    "end": 20.427369499999998,
+    "pause": 0,
+    "kind": "nature",
+    "title": "No es ciencia ficción",
+    "text": "No estamos hablando de ciencia ficción. Tampoco de un experimento creado por científicos. Es una capacidad que desarrolló la propia naturaleza."
+  },
+  {
+    "start": 20.427369499999998,
+    "end": 26.456338000000002,
+    "pause": 0,
+    "kind": "scale",
+    "title": "Apenas unos milímetros",
+    "text": "Y lo más sorprendente es que este animal apenas mide unos pocos milímetros."
+  },
+  {
+    "start": 26.456338000000002,
+    "end": 33.1372335,
+    "pause": 0.3,
+    "kind": "identity",
+    "title": "Turritopsis dohrnii",
+    "text": "Su nombre científico es Turritopsis dohrnii, aunque muchos la conocen como la medusa inmortal."
+  },
+  {
+    "start": 33.1372335,
+    "end": 50.836973,
+    "pause": 0,
+    "kind": "anatomy",
+    "title": "Anatomía de una medusa",
+    "text": "A simple vista, no parece tener nada extraordinario. Su cuerpo es transparente, posee pequeños tentáculos y, en su interior, se puede distinguir una estructura de color rojizo. Sin embargo, esconde una de las capacidades más sorprendentes del reino animal."
+  },
+  {
+    "start": 50.836973,
+    "end": 56.21449,
+    "pause": 0,
+    "kind": "cycle",
+    "title": "El ciclo normal",
+    "text": "Para comprenderla, primero debemos conocer cómo comienza la vida de una medusa."
+  },
+  {
+    "start": 56.21449,
+    "end": 62.479954500000005,
+    "pause": 0,
+    "kind": "larva",
+    "title": "Larva",
+    "text": "Todo empieza con una pequeña larva que nada hasta encontrar una superficie a la cual adherirse."
+  },
+  {
+    "start": 62.479954500000005,
+    "end": 71.923424,
+    "pause": 0,
+    "kind": "polyp",
+    "title": "Pólipo",
+    "text": "Con el tiempo, se transforma en un pólipo, una estructura que puede parecerse a una diminuta planta submarina, pero que en realidad es un animal."
+  },
+  {
+    "start": 71.923424,
+    "end": 81.15876399999999,
+    "pause": 0,
+    "kind": "bud",
+    "title": "Nacen nuevas medusas",
+    "text": "De estos pólipos pueden surgir pequeñas medusas que se desprenden, comienzan a nadar libremente, crecen y alcanzan la edad adulta."
+  },
+  {
+    "start": 81.15876399999999,
+    "end": 89.922381,
+    "pause": 0.25,
+    "kind": "reverse",
+    "title": "Rompe las reglas",
+    "text": "Hasta aquí, nada demasiado extraño. Pero es precisamente en este punto donde nuestra protagonista rompe las reglas."
+  },
+  {
+    "start": 89.922381,
+    "end": 100.45786849999999,
+    "pause": 0.3,
+    "kind": "stress",
+    "title": "Estrés y transformación",
+    "text": "Cuando la medusa inmortal experimenta determinadas condiciones de estrés, como la falta de alimento o una lesión, puede iniciar una transformación extraordinaria."
+  },
+  {
+    "start": 100.45786849999999,
+    "end": 105.6961455,
+    "pause": 0,
+    "kind": "collapse",
+    "title": "La medusa se contrae",
+    "text": "Sus tentáculos comienzan a retraerse. Su cuerpo pierde su forma habitual."
+  },
+  {
+    "start": 105.6961455,
+    "end": 114.2784925,
+    "pause": 0.35,
+    "kind": "cyst",
+    "title": "Regreso a una etapa anterior",
+    "text": "Y lo que antes era una medusa nadando libremente termina convirtiéndose en una pequeña estructura que se adhiere a una superficie."
+  },
+  {
+    "start": 114.2784925,
+    "end": 118.3862585,
+    "pause": 0.45,
+    "kind": "regrow",
+    "title": "Un pólipo vuelve a crecer",
+    "text": "Poco después, de ella surge nuevamente un pólipo."
+  },
+  {
+    "start": 118.3862585,
+    "end": 128.47246,
+    "pause": 0,
+    "kind": "cycle",
+    "title": "Un ciclo que se repite",
+    "text": "Una medusa adulta acaba de regresar a una etapa anterior de su propio ciclo de vida. Y desde ese pólipo pueden surgir nuevas medusas."
+  },
+  {
+    "start": 128.47246,
+    "end": 134.985862,
+    "pause": 0,
+    "kind": "micro",
+    "title": "Más allá de lo visible",
+    "text": "Pero lo verdaderamente fascinante ocurre a una escala que nuestros ojos no pueden observar."
+  },
+  {
+    "start": 134.985862,
+    "end": 142.798095,
+    "pause": 0.2,
+    "kind": "cells",
+    "title": "Transdiferenciación",
+    "text": "Dentro de su cuerpo, algunas células pueden cambiar de identidad mediante un proceso conocido como transdiferenciación."
+  },
+  {
+    "start": 142.798095,
+    "end": 156.1466555,
+    "pause": 0,
+    "kind": "types",
+    "title": "Células especializadas",
+    "text": "Normalmente, las células de un organismo están especializadas en realizar determinadas funciones. Algunas forman músculos. Otras forman tejidos nerviosos. Y otras se encargan de proteger el organismo."
+  },
+  {
+    "start": 156.1466555,
+    "end": 170.322449,
+    "pause": 0.25,
+    "kind": "cells",
+    "title": "Cambio de función",
+    "text": "Sin embargo, durante esta transformación, ciertas células pueden adquirir características y funciones diferentes, contribuyendo a reconstruir el cuerpo de la medusa."
+  },
+  {
+    "start": 170.322449,
+    "end": 185.374229,
+    "pause": 0,
+    "kind": "repeat",
+    "title": "¿Puede repetirlo para siempre?",
+    "text": "Y entonces surge una pregunta inevitable. ¿Puede repetir este proceso para siempre? En condiciones de laboratorio, los investigadores han observado que esta especie puede experimentar su rejuvenecimiento más de una vez. Pero aquí debemos hacer una aclaración importante."
+  },
+  {
+    "start": 185.374229,
+    "end": 190.0096375,
+    "pause": 0.25,
+    "kind": "limits",
+    "title": "Inmortal no es indestructible",
+    "text": "Ser biológicamente inmortal no significa ser indestructible."
+  },
+  {
+    "start": 190.0096375,
+    "end": 207.356077,
+    "pause": 0,
+    "kind": "predator",
+    "title": "Los límites de la supervivencia",
+    "text": "Esta medusa puede ser devorada por otros animales, sufrir enfermedades o morir si las condiciones ambientales son demasiado extremas. Su extraordinaria capacidad consiste en que puede evitar el final habitual de su ciclo vital mediante una transformación biológica."
+  },
+  {
+    "start": 207.356077,
+    "end": 212.8655325,
+    "pause": 0,
+    "kind": "lab",
+    "title": "Una investigación científica",
+    "text": "Y precisamente por eso ha llamado la atención de científicos de todo el mundo."
+  },
+  {
+    "start": 212.8655325,
+    "end": 231.2900115,
+    "pause": 0,
+    "kind": "dna",
+    "title": "Estudio de 2022",
+    "text": "En dos mil veintidós, un equipo de investigadores publicó un estudio en el que comparó su genoma con el de otra especie de medusa emparentada. Encontraron diferencias genéticas relacionadas con la reparación del ADN, el mantenimiento de los cromosomas y otros procesos celulares asociados al envejecimiento."
+  },
+  {
+    "start": 231.2900115,
+    "end": 249.7390705,
+    "pause": 0,
+    "kind": "research",
+    "title": "Comprender el envejecimiento",
+    "text": "Estos descubrimientos podrían ayudarnos a comprender mejor algunos de los mecanismos que intervienen en el deterioro de los organismos. Sin embargo, todavía estamos lejos de comprender completamente esta capacidad. Y mucho más lejos de poder reproducirla en seres humanos."
+  },
+  {
+    "start": 249.7390705,
+    "end": 264.289025,
+    "pause": 0,
+    "kind": "human",
+    "title": "La búsqueda humana",
+    "text": "Durante miles de años, la humanidad ha buscado una manera de vencer al envejecimiento. Hemos construido laboratorios, desarrollado tecnologías y estudiado los mecanismos más profundos de nuestras propias células."
+  },
+  {
+    "start": 264.289025,
+    "end": 279.123685,
+    "pause": 0.3,
+    "kind": "ocean",
+    "title": "Una criatura diminuta",
+    "text": "Y mientras nosotros seguimos intentando comprender por qué envejecemos... En algún lugar del océano, una criatura de apenas unos milímetros puede regresar a una etapa juvenil de su existencia."
+  },
+  {
+    "start": 279.123685,
+    "end": 296.672625,
+    "pause": 0,
+    "kind": "final",
+    "title": "Las respuestas de la naturaleza",
+    "text": "Tal vez la naturaleza todavía esconde respuestas a preguntas que la humanidad lleva siglos intentando resolver. Y algunas de esas respuestas podrían encontrarse en los seres vivos más pequeños y aparentemente insignificantes del planeta."
+  }
+]
