@@ -1,0 +1,569 @@
+[
+  {
+    "at": 0,
+    "kind": "mystery",
+    "title": "",
+    "zoom": 1.02,
+    "anchor": "Mientras"
+  },
+  {
+    "at": 3240,
+    "kind": "macro",
+    "title": "",
+    "zoom": 1.05,
+    "anchor": "existe una diminuta"
+  },
+  {
+    "at": 5620,
+    "kind": "detail",
+    "title": "¿QUÉ LA HACE DIFERENTE?",
+    "zoom": 1,
+    "anchor": "capaz de hacer"
+  },
+  {
+    "at": 8340,
+    "kind": "tease",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Regresar"
+  },
+  {
+    "at": 9380,
+    "kind": "tease",
+    "title": "VOLVER ATRÁS",
+    "zoom": 1,
+    "anchor": "juvenil"
+  },
+  {
+    "at": 11500,
+    "kind": "mystery",
+    "title": "",
+    "zoom": 1.1,
+    "anchor": "No estamos"
+  },
+  {
+    "at": 14100,
+    "kind": "detail",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Tampoco"
+  },
+  {
+    "at": 17340,
+    "kind": "macro",
+    "title": "LA NATURALEZA",
+    "zoom": 1,
+    "anchor": "Es una capacidad"
+  },
+  {
+    "at": 22880,
+    "kind": "scale",
+    "title": "",
+    "zoom": 1,
+    "anchor": "este animal"
+  },
+  {
+    "at": 25500,
+    "kind": "scale",
+    "title": "UNOS POCOS MILÍMETROS",
+    "zoom": 1,
+    "anchor": "milímetros"
+  },
+  {
+    "at": 28280,
+    "kind": "identity",
+    "title": "TURRITOPSIS DOHRNII",
+    "zoom": 1,
+    "anchor": "Turritopsis dohrnii"
+  },
+  {
+    "at": 31680,
+    "kind": "identity",
+    "title": "LA MEDUSA INMORTAL",
+    "zoom": 1.05,
+    "anchor": "medusa inmortal"
+  },
+  {
+    "at": 33600,
+    "kind": "macro",
+    "title": "",
+    "zoom": 1,
+    "anchor": "A simple vista"
+  },
+  {
+    "at": 37820,
+    "kind": "anatomy",
+    "title": "CUERPO TRANSPARENTE",
+    "zoom": 1,
+    "anchor": "transparente"
+  },
+  {
+    "at": 39980,
+    "kind": "tentacle",
+    "title": "",
+    "zoom": 1,
+    "anchor": "tentáculos"
+  },
+  {
+    "at": 44100,
+    "kind": "detail",
+    "title": "",
+    "zoom": 1,
+    "anchor": "rojizo"
+  },
+  {
+    "at": 45446,
+    "kind": "mystery",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Sin embargo"
+  },
+  {
+    "at": 51316,
+    "kind": "ocean",
+    "title": "EL COMIENZO DE LA VIDA",
+    "zoom": 1,
+    "anchor": "Para comprenderla"
+  },
+  {
+    "at": 58720,
+    "kind": "larva",
+    "title": "LARVA",
+    "zoom": 1,
+    "anchor": "larva"
+  },
+  {
+    "at": 60620,
+    "kind": "settle",
+    "title": "",
+    "zoom": 1,
+    "anchor": "superficie"
+  },
+  {
+    "at": 64640,
+    "kind": "polyp",
+    "title": "PÓLIPO",
+    "zoom": 1,
+    "anchor": "pólipo"
+  },
+  {
+    "at": 68240,
+    "kind": "polyp",
+    "title": "",
+    "zoom": 1.15,
+    "anchor": "planta submarina"
+  },
+  {
+    "at": 74100,
+    "kind": "bud",
+    "title": "",
+    "zoom": 1,
+    "anchor": "pequeñas medusas"
+  },
+  {
+    "at": 77160,
+    "kind": "swim",
+    "title": "",
+    "zoom": 1,
+    "anchor": "nadar libremente"
+  },
+  {
+    "at": 80240,
+    "kind": "adult",
+    "title": "ADULTA",
+    "zoom": 1,
+    "anchor": "edad adulta"
+  },
+  {
+    "at": 81547,
+    "kind": "cycle",
+    "title": "CICLO NORMAL",
+    "zoom": 1,
+    "anchor": "Hasta aquí"
+  },
+  {
+    "at": 88520,
+    "kind": "mystery",
+    "title": "ALGO CAMBIA",
+    "zoom": 1,
+    "anchor": "rompe las reglas"
+  },
+  {
+    "at": 90377,
+    "kind": "adult",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Cuando"
+  },
+  {
+    "at": 93600,
+    "kind": "stress",
+    "title": "ESTRÉS",
+    "zoom": 1,
+    "anchor": "estrés"
+  },
+  {
+    "at": 94780,
+    "kind": "stress",
+    "title": "",
+    "zoom": 1.12,
+    "anchor": "falta de alimento"
+  },
+  {
+    "at": 98020,
+    "kind": "stress",
+    "title": "",
+    "zoom": 1,
+    "anchor": "transformación"
+  },
+  {
+    "at": 100836,
+    "kind": "collapse",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Sus tentáculos"
+  },
+  {
+    "at": 103560,
+    "kind": "collapse",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Su cuerpo"
+  },
+  {
+    "at": 106140,
+    "kind": "collapse",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Y lo que antes"
+  },
+  {
+    "at": 109340,
+    "kind": "cyst",
+    "title": "",
+    "zoom": 1,
+    "anchor": "termina convirtiéndose"
+  },
+  {
+    "at": 116220,
+    "kind": "regrow",
+    "title": "",
+    "zoom": 1,
+    "anchor": "surge nuevamente"
+  },
+  {
+    "at": 117760,
+    "kind": "regrow",
+    "title": "PÓLIPO",
+    "zoom": 1,
+    "anchor": "pólipo"
+  },
+  {
+    "at": 118960,
+    "kind": "recap",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Una medusa adulta"
+  },
+  {
+    "at": 120880,
+    "kind": "recap",
+    "title": "REVERSIÓN DEL CICLO",
+    "zoom": 1,
+    "anchor": "regresar"
+  },
+  {
+    "at": 127440,
+    "kind": "bud",
+    "title": "",
+    "zoom": 1,
+    "anchor": "nuevas medusas"
+  },
+  {
+    "at": 128880,
+    "kind": "micro",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Pero lo verdaderamente"
+  },
+  {
+    "at": 136740,
+    "kind": "cells",
+    "title": "",
+    "zoom": 1,
+    "anchor": "algunas células"
+  },
+  {
+    "at": 141280,
+    "kind": "cells",
+    "title": "TRANSDIFERENCIACIÓN",
+    "zoom": 1,
+    "anchor": "transdiferenciación"
+  },
+  {
+    "at": 143300,
+    "kind": "types",
+    "title": "CÉLULAS ESPECIALIZADAS",
+    "zoom": 1,
+    "anchor": "Normalmente"
+  },
+  {
+    "at": 150120,
+    "kind": "muscle",
+    "title": "MÚSCULO",
+    "zoom": 1,
+    "anchor": "músculos"
+  },
+  {
+    "at": 151760,
+    "kind": "neuron",
+    "title": "TEJIDO NERVIOSO",
+    "zoom": 1,
+    "anchor": "tejidos nerviosos"
+  },
+  {
+    "at": 154680,
+    "kind": "barrier",
+    "title": "PROTECCIÓN",
+    "zoom": 1,
+    "anchor": "proteger"
+  },
+  {
+    "at": 156544,
+    "kind": "cells",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Sin embargo"
+  },
+  {
+    "at": 162340,
+    "kind": "cells",
+    "title": "CAMBIO DE FUNCIÓN",
+    "zoom": 1,
+    "anchor": "funciones diferentes"
+  },
+  {
+    "at": 164840,
+    "kind": "repair",
+    "title": "",
+    "zoom": 1,
+    "anchor": "reconstruir"
+  },
+  {
+    "at": 167400,
+    "kind": "mystery",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Y entonces"
+  },
+  {
+    "at": 172160,
+    "kind": "repeat",
+    "title": "¿PARA SIEMPRE?",
+    "zoom": 1,
+    "anchor": "para siempre"
+  },
+  {
+    "at": 174400,
+    "kind": "lab",
+    "title": "",
+    "zoom": 1,
+    "anchor": "laboratorio"
+  },
+  {
+    "at": 180240,
+    "kind": "recap",
+    "title": "",
+    "zoom": 1,
+    "anchor": "más de una vez"
+  },
+  {
+    "at": 183480,
+    "kind": "adult",
+    "title": "",
+    "zoom": 1,
+    "anchor": "aclaración importante"
+  },
+  {
+    "at": 185766,
+    "kind": "adult",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Ser biológicamente"
+  },
+  {
+    "at": 188920,
+    "kind": "limits",
+    "title": "INMORTAL ≠ INDESTRUCTIBLE",
+    "zoom": 1,
+    "anchor": "indestructible"
+  },
+  {
+    "at": 191560,
+    "kind": "predator",
+    "title": "",
+    "zoom": 1,
+    "anchor": "devorada"
+  },
+  {
+    "at": 193760,
+    "kind": "stress",
+    "title": "",
+    "zoom": 1,
+    "anchor": "enfermedades"
+  },
+  {
+    "at": 197880,
+    "kind": "stress",
+    "title": "",
+    "zoom": 1,
+    "anchor": "extremas"
+  },
+  {
+    "at": 199045,
+    "kind": "recap",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Su extraordinaria"
+  },
+  {
+    "at": 210580,
+    "kind": "lab",
+    "title": "",
+    "zoom": 1,
+    "anchor": "científicos"
+  },
+  {
+    "at": 213440,
+    "kind": "lab",
+    "title": "2022",
+    "zoom": 1,
+    "anchor": "dos mil veintidós"
+  },
+  {
+    "at": 217900,
+    "kind": "compare",
+    "title": "COMPARACIÓN GENÉTICA",
+    "zoom": 1,
+    "anchor": "genoma"
+  },
+  {
+    "at": 224180,
+    "kind": "dna",
+    "title": "REPARACIÓN DEL ADN",
+    "zoom": 1,
+    "anchor": "reparación del ADN"
+  },
+  {
+    "at": 226820,
+    "kind": "chromosome",
+    "title": "CROMOSOMAS",
+    "zoom": 1,
+    "anchor": "cromosomas"
+  },
+  {
+    "at": 230240,
+    "kind": "research",
+    "title": "",
+    "zoom": 1,
+    "anchor": "envejecimiento"
+  },
+  {
+    "at": 231734,
+    "kind": "research",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Estos descubrimientos"
+  },
+  {
+    "at": 237660,
+    "kind": "cells",
+    "title": "",
+    "zoom": 1,
+    "anchor": "deterioro"
+  },
+  {
+    "at": 239857,
+    "kind": "lab",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Sin embargo"
+  },
+  {
+    "at": 248640,
+    "kind": "human",
+    "title": "AÚN NO EN HUMANOS",
+    "zoom": 1,
+    "anchor": "seres humanos"
+  },
+  {
+    "at": 250209,
+    "kind": "human",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Durante miles"
+  },
+  {
+    "at": 257100,
+    "kind": "lab",
+    "title": "",
+    "zoom": 1,
+    "anchor": "laboratorios"
+  },
+  {
+    "at": 263540,
+    "kind": "micro",
+    "title": "",
+    "zoom": 1,
+    "anchor": "células"
+  },
+  {
+    "at": 264720,
+    "kind": "human",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Y mientras"
+  },
+  {
+    "at": 270440,
+    "kind": "ocean",
+    "title": "",
+    "zoom": 1,
+    "anchor": "En algún lugar"
+  },
+  {
+    "at": 273680,
+    "kind": "scale",
+    "title": "",
+    "zoom": 1,
+    "anchor": "unos milímetros"
+  },
+  {
+    "at": 275800,
+    "kind": "tease",
+    "title": "",
+    "zoom": 1,
+    "anchor": "regresar"
+  },
+  {
+    "at": 280385,
+    "kind": "final",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Tal vez"
+  },
+  {
+    "at": 288123,
+    "kind": "ocean",
+    "title": "",
+    "zoom": 1,
+    "anchor": "Y algunas"
+  },
+  {
+    "at": 291440,
+    "kind": "final",
+    "title": "",
+    "zoom": 1,
+    "anchor": "seres vivos"
+  }
+]
