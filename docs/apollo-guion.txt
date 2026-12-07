@@ -1,0 +1,57 @@
+[tense]
+A pocos minutos de tocar la Luna, los astronautas del Apolo once se encontraron con un problema que no esperaban.
+
+La computadora que debía guiarlos hasta la superficie empezó a emitir alarmas.
+
+En su pantalla apareció un número: doce cero dos.
+
+[short pause]
+Desde la Tierra, alguien tenía que decidir si era seguro continuar.
+
+[thoughtful]
+Era el veinte de julio de mil novecientos sesenta y nueve.
+
+Neil Armstrong y Buzz Aldrin descendían en el módulo lunar Águila, mientras Michael Collins permanecía en órbita alrededor de la Luna.
+
+Buena parte de la navegación dependía de una pequeña computadora diseñada específicamente para las misiones Apolo.
+
+Tenía apenas dos mil cuarenta y ocho palabras de memoria de trabajo. Una cantidad diminuta para los estándares actuales.
+
+Aun así, debía procesar información de los sensores, calcular la trayectoria y ayudar a controlar el motor durante el descenso.
+
+Pero entonces apareció la alarma. Y no fue la única.
+
+[tense]
+Durante el descenso se repitieron los avisos doce cero dos y doce cero uno.
+
+El origen del problema estaba relacionado con otro instrumento de la nave: el radar que serviría para encontrarse con el módulo de mando después de despegar de la Luna.
+
+Una interacción entre los sistemas eléctricos provocaba que el radar generara solicitudes innecesarias, consumiendo parte del tiempo de procesamiento de la computadora.
+
+El sistema estaba recibiendo más trabajo del que podía atender.
+
+[short pause]
+¿Por qué no dejó de funcionar?
+
+[intrigued]
+La respuesta estaba en la forma en que había sido diseñado su software. El equipo de desarrollo, en el que Margaret Hamilton desempeñó un papel fundamental, había previsto mecanismos de recuperación ante errores.
+
+La computadora asignaba prioridades a sus tareas. Algunas podían esperar. Otras eran indispensables para la supervivencia de la tripulación.
+
+Al detectar la sobrecarga, el sistema podía reiniciar su ejecución, abandonar trabajo no esencial y recuperar las tareas críticas para el descenso.
+
+En Houston, el equipo de control evaluó las alarmas. Con la ayuda del especialista Jack Garman, el responsable de guiado Steve Bales recomendó continuar.
+
+La misión todavía no estaba a salvo.
+
+Armstrong observó que la zona hacia la que se dirigían tenía cráteres y rocas. Tomó el control de parte del descenso y buscó un lugar más adecuado.
+
+[short pause]
+Finalmente, el Águila se posó sobre la superficie lunar.
+
+La humanidad acababa de llegar a la Luna. Pero detrás de aquella hazaña había mucho más que cohetes, astronautas y cálculos matemáticos.
+
+[thoughtful]
+Había personas que habían diseñado un sistema capaz de recuperarse cuando algo salía mal.
+
+Y aquel día, una de las máquinas más importantes de la historia demostró que un buen diseño no consiste únicamente en evitar los errores, sino también en saber cómo sobrevivir a ellos.

@@ -1,0 +1,152 @@
+[
+  {
+    "id": 0,
+    "kind": "descent",
+    "tag": "[tense]",
+    "text": "A pocos minutos de tocar la Luna, los astronautas del Apolo once se encontraron con un problema que no esperaban."
+  },
+  {
+    "id": 1,
+    "kind": "cockpit",
+    "tag": "",
+    "text": "La computadora que debía guiarlos hasta la superficie empezó a emitir alarmas."
+  },
+  {
+    "id": 2,
+    "kind": "alarm",
+    "tag": "",
+    "text": "En su pantalla apareció un número: doce cero dos."
+  },
+  {
+    "id": 3,
+    "kind": "silence",
+    "tag": "[short pause]",
+    "text": "Desde la Tierra, alguien tenía que decidir si era seguro continuar."
+  },
+  {
+    "id": 4,
+    "kind": "date",
+    "tag": "[thoughtful]",
+    "text": "Era el veinte de julio de mil novecientos sesenta y nueve."
+  },
+  {
+    "id": 5,
+    "kind": "orbit",
+    "tag": "",
+    "text": "Neil Armstrong y Buzz Aldrin descendían en el módulo lunar Águila, mientras Michael Collins permanecía en órbita alrededor de la Luna."
+  },
+  {
+    "id": 6,
+    "kind": "computer",
+    "tag": "",
+    "text": "Buena parte de la navegación dependía de una pequeña computadora diseñada específicamente para las misiones Apolo."
+  },
+  {
+    "id": 7,
+    "kind": "memory",
+    "tag": "",
+    "text": "Tenía apenas dos mil cuarenta y ocho palabras de memoria de trabajo. Una cantidad diminuta para los estándares actuales."
+  },
+  {
+    "id": 8,
+    "kind": "guidance",
+    "tag": "",
+    "text": "Aun así, debía procesar información de los sensores, calcular la trayectoria y ayudar a controlar el motor durante el descenso."
+  },
+  {
+    "id": 9,
+    "kind": "alarm",
+    "tag": "",
+    "text": "Pero entonces apareció la alarma. Y no fue la única."
+  },
+  {
+    "id": 10,
+    "kind": "alarm2",
+    "tag": "[tense]",
+    "text": "Durante el descenso se repitieron los avisos doce cero dos y doce cero uno."
+  },
+  {
+    "id": 11,
+    "kind": "radar",
+    "tag": "",
+    "text": "El origen del problema estaba relacionado con otro instrumento de la nave: el radar que serviría para encontrarse con el módulo de mando después de despegar de la Luna."
+  },
+  {
+    "id": 12,
+    "kind": "traffic",
+    "tag": "",
+    "text": "Una interacción entre los sistemas eléctricos provocaba que el radar generara solicitudes innecesarias, consumiendo parte del tiempo de procesamiento de la computadora."
+  },
+  {
+    "id": 13,
+    "kind": "overload",
+    "tag": "",
+    "text": "El sistema estaba recibiendo más trabajo del que podía atender."
+  },
+  {
+    "id": 14,
+    "kind": "question",
+    "tag": "[short pause]",
+    "text": "¿Por qué no dejó de funcionar?"
+  },
+  {
+    "id": 15,
+    "kind": "software",
+    "tag": "[intrigued]",
+    "text": "La respuesta estaba en la forma en que había sido diseñado su software. El equipo de desarrollo, en el que Margaret Hamilton desempeñó un papel fundamental, había previsto mecanismos de recuperación ante errores."
+  },
+  {
+    "id": 16,
+    "kind": "priority",
+    "tag": "",
+    "text": "La computadora asignaba prioridades a sus tareas. Algunas podían esperar. Otras eran indispensables para la supervivencia de la tripulación."
+  },
+  {
+    "id": 17,
+    "kind": "recover",
+    "tag": "",
+    "text": "Al detectar la sobrecarga, el sistema podía reiniciar su ejecución, abandonar trabajo no esencial y recuperar las tareas críticas para el descenso."
+  },
+  {
+    "id": 18,
+    "kind": "control",
+    "tag": "",
+    "text": "En Houston, el equipo de control evaluó las alarmas. Con la ayuda del especialista Jack Garman, el responsable de guiado Steve Bales recomendó continuar."
+  },
+  {
+    "id": 19,
+    "kind": "descent",
+    "tag": "",
+    "text": "La misión todavía no estaba a salvo."
+  },
+  {
+    "id": 20,
+    "kind": "terrain",
+    "tag": "",
+    "text": "Armstrong observó que la zona hacia la que se dirigían tenía cráteres y rocas. Tomó el control de parte del descenso y buscó un lugar más adecuado."
+  },
+  {
+    "id": 21,
+    "kind": "touchdown",
+    "tag": "[short pause]",
+    "text": "Finalmente, el Águila se posó sobre la superficie lunar."
+  },
+  {
+    "id": 22,
+    "kind": "surface",
+    "tag": "",
+    "text": "La humanidad acababa de llegar a la Luna. Pero detrás de aquella hazaña había mucho más que cohetes, astronautas y cálculos matemáticos."
+  },
+  {
+    "id": 23,
+    "kind": "code",
+    "tag": "[thoughtful]",
+    "text": "Había personas que habían diseñado un sistema capaz de recuperarse cuando algo salía mal."
+  },
+  {
+    "id": 24,
+    "kind": "final",
+    "tag": "",
+    "text": "Y aquel día, una de las máquinas más importantes de la historia demostró que un buen diseño no consiste únicamente en evitar los errores, sino también en saber cómo sobrevivir a ellos."
+  }
+]

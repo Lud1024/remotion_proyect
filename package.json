@@ -9,7 +9,9 @@
     "check": "tsc --noEmit",
     "qa:timing": "node tools/check-timing.mjs",
     "render:medusa": "remotion render src/index.ts Medusa out/medusa.mp4",
-    "qa:medusa": "node tools/check-medusa.mjs"
+    "qa:medusa": "node tools/check-medusa.mjs",
+    "qa:apollo": "node tools/check-apollo.mjs",
+    "preview:apollo": "remotion studio src/index.ts"
   },
   "dependencies": {
     "@remotion/media": "4.0.539",

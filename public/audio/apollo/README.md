@@ -1,0 +1,1 @@
+Episodio 003: colocar aquí el MP3 original de Kate con el nombre narration.mp3. No copiar audios de capítulos anteriores. La composición se inicia en modo borrador sin audio hasta que se valide timing.json.

@@ -1,0 +1,2743 @@
+{
+  "status": "draft",
+  "source": "Estimated reading pace only; no audio received",
+  "durationMs": 168858,
+  "cues": [
+    {
+      "id": 0,
+      "startMs": 0
+    },
+    {
+      "id": 1,
+      "startMs": 7188
+    },
+    {
+      "id": 2,
+      "startMs": 11954
+    },
+    {
+      "id": 3,
+      "startMs": 15415
+    },
+    {
+      "id": 4,
+      "startMs": 20220
+    },
+    {
+      "id": 5,
+      "startMs": 24321
+    },
+    {
+      "id": 6,
+      "startMs": 32197
+    },
+    {
+      "id": 7,
+      "startMs": 38611
+    },
+    {
+      "id": 8,
+      "startMs": 46087
+    },
+    {
+      "id": 9,
+      "startMs": 53574
+    },
+    {
+      "id": 10,
+      "startMs": 57641
+    },
+    {
+      "id": 11,
+      "startMs": 62748
+    },
+    {
+      "id": 12,
+      "startMs": 73046
+    },
+    {
+      "id": 13,
+      "startMs": 81909
+    },
+    {
+      "id": 14,
+      "startMs": 85920
+    },
+    {
+      "id": 15,
+      "startMs": 88849
+    },
+    {
+      "id": 16,
+      "startMs": 101265
+    },
+    {
+      "id": 17,
+      "startMs": 109510
+    },
+    {
+      "id": 18,
+      "startMs": 117867
+    },
+    {
+      "id": 19,
+      "startMs": 127081
+    },
+    {
+      "id": 20,
+      "startMs": 129856
+    },
+    {
+      "id": 21,
+      "startMs": 139593
+    },
+    {
+      "id": 22,
+      "startMs": 143735
+    },
+    {
+      "id": 23,
+      "startMs": 152171
+    },
+    {
+      "id": 24,
+      "startMs": 157600
+    }
+  ],
+  "words": [
+    {
+      "text": "A",
+      "startMs": 0,
+      "endMs": 233,
+      "emphasis": false
+    },
+    {
+      "text": "pocos",
+      "startMs": 251,
+      "endMs": 576,
+      "emphasis": false
+    },
+    {
+      "text": "minutos",
+      "startMs": 594,
+      "endMs": 965,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 983,
+      "endMs": 1239,
+      "emphasis": false
+    },
+    {
+      "text": "tocar",
+      "startMs": 1257,
+      "endMs": 1582,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 1600,
+      "endMs": 1856,
+      "emphasis": false
+    },
+    {
+      "text": "Luna,",
+      "startMs": 1874,
+      "endMs": 2176,
+      "emphasis": true
+    },
+    {
+      "text": "los",
+      "startMs": 2194,
+      "endMs": 2473,
+      "emphasis": false
+    },
+    {
+      "text": "astronautas",
+      "startMs": 2491,
+      "endMs": 2954,
+      "emphasis": false
+    },
+    {
+      "text": "del",
+      "startMs": 2972,
+      "endMs": 3251,
+      "emphasis": false
+    },
+    {
+      "text": "Apolo",
+      "startMs": 3269,
+      "endMs": 3594,
+      "emphasis": false
+    },
+    {
+      "text": "once",
+      "startMs": 3612,
+      "endMs": 3914,
+      "emphasis": false
+    },
+    {
+      "text": "se",
+      "startMs": 3932,
+      "endMs": 4188,
+      "emphasis": false
+    },
+    {
+      "text": "encontraron",
+      "startMs": 4206,
+      "endMs": 4669,
+      "emphasis": false
+    },
+    {
+      "text": "con",
+      "startMs": 4687,
+      "endMs": 4966,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "startMs": 4984,
+      "endMs": 5240,
+      "emphasis": false
+    },
+    {
+      "text": "problema",
+      "startMs": 5258,
+      "endMs": 5652,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 5670,
+      "endMs": 5949,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 5967,
+      "endMs": 6223,
+      "emphasis": false
+    },
+    {
+      "text": "esperaban.",
+      "startMs": 6241,
+      "endMs": 6658,
+      "emphasis": false
+    },
+    {
+      "text": "La",
+      "startMs": 7188,
+      "endMs": 7444,
+      "emphasis": false
+    },
+    {
+      "text": "computadora",
+      "startMs": 7462,
+      "endMs": 7925,
+      "emphasis": true
+    },
+    {
+      "text": "que",
+      "startMs": 7943,
+      "endMs": 8222,
+      "emphasis": false
+    },
+    {
+      "text": "debía",
+      "startMs": 8240,
+      "endMs": 8565,
+      "emphasis": false
+    },
+    {
+      "text": "guiarlos",
+      "startMs": 8583,
+      "endMs": 8977,
+      "emphasis": false
+    },
+    {
+      "text": "hasta",
+      "startMs": 8995,
+      "endMs": 9320,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 9338,
+      "endMs": 9594,
+      "emphasis": false
+    },
+    {
+      "text": "superficie",
+      "startMs": 9612,
+      "endMs": 10052,
+      "emphasis": false
+    },
+    {
+      "text": "empezó",
+      "startMs": 10070,
+      "endMs": 10418,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 10436,
+      "endMs": 10669,
+      "emphasis": false
+    },
+    {
+      "text": "emitir",
+      "startMs": 10687,
+      "endMs": 11035,
+      "emphasis": false
+    },
+    {
+      "text": "alarmas.",
+      "startMs": 11053,
+      "endMs": 11424,
+      "emphasis": true
+    },
+    {
+      "text": "En",
+      "startMs": 11954,
+      "endMs": 12210,
+      "emphasis": false
+    },
+    {
+      "text": "su",
+      "startMs": 12228,
+      "endMs": 12484,
+      "emphasis": false
+    },
+    {
+      "text": "pantalla",
+      "startMs": 12502,
+      "endMs": 12896,
+      "emphasis": false
+    },
+    {
+      "text": "apareció",
+      "startMs": 12914,
+      "endMs": 13308,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "startMs": 13326,
+      "endMs": 13582,
+      "emphasis": false
+    },
+    {
+      "text": "número:",
+      "startMs": 13600,
+      "endMs": 13948,
+      "emphasis": false
+    },
+    {
+      "text": "doce",
+      "startMs": 13966,
+      "endMs": 14268,
+      "emphasis": true
+    },
+    {
+      "text": "cero",
+      "startMs": 14286,
+      "endMs": 14588,
+      "emphasis": true
+    },
+    {
+      "text": "dos.",
+      "startMs": 14606,
+      "endMs": 14885,
+      "emphasis": true
+    },
+    {
+      "text": "Desde",
+      "startMs": 15415,
+      "endMs": 15740,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 15758,
+      "endMs": 16014,
+      "emphasis": false
+    },
+    {
+      "text": "Tierra,",
+      "startMs": 16032,
+      "endMs": 16380,
+      "emphasis": false
+    },
+    {
+      "text": "alguien",
+      "startMs": 16398,
+      "endMs": 16769,
+      "emphasis": false
+    },
+    {
+      "text": "tenía",
+      "startMs": 16787,
+      "endMs": 17112,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 17130,
+      "endMs": 17409,
+      "emphasis": false
+    },
+    {
+      "text": "decidir",
+      "startMs": 17427,
+      "endMs": 17798,
+      "emphasis": false
+    },
+    {
+      "text": "si",
+      "startMs": 17816,
+      "endMs": 18072,
+      "emphasis": false
+    },
+    {
+      "text": "era",
+      "startMs": 18090,
+      "endMs": 18369,
+      "emphasis": false
+    },
+    {
+      "text": "seguro",
+      "startMs": 18387,
+      "endMs": 18735,
+      "emphasis": false
+    },
+    {
+      "text": "continuar.",
+      "startMs": 18753,
+      "endMs": 19170,
+      "emphasis": false
+    },
+    {
+      "text": "Era",
+      "startMs": 20220,
+      "endMs": 20499,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 20517,
+      "endMs": 20773,
+      "emphasis": false
+    },
+    {
+      "text": "veinte",
+      "startMs": 20791,
+      "endMs": 21139,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 21157,
+      "endMs": 21413,
+      "emphasis": false
+    },
+    {
+      "text": "julio",
+      "startMs": 21431,
+      "endMs": 21756,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 21774,
+      "endMs": 22030,
+      "emphasis": false
+    },
+    {
+      "text": "mil",
+      "startMs": 22048,
+      "endMs": 22327,
+      "emphasis": false
+    },
+    {
+      "text": "novecientos",
+      "startMs": 22345,
+      "endMs": 22808,
+      "emphasis": false
+    },
+    {
+      "text": "sesenta",
+      "startMs": 22826,
+      "endMs": 23197,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "startMs": 23215,
+      "endMs": 23448,
+      "emphasis": false
+    },
+    {
+      "text": "nueve.",
+      "startMs": 23466,
+      "endMs": 23791,
+      "emphasis": false
+    },
+    {
+      "text": "Neil",
+      "startMs": 24321,
+      "endMs": 24623,
+      "emphasis": false
+    },
+    {
+      "text": "Armstrong",
+      "startMs": 24641,
+      "endMs": 25058,
+      "emphasis": true
+    },
+    {
+      "text": "y",
+      "startMs": 25076,
+      "endMs": 25309,
+      "emphasis": false
+    },
+    {
+      "text": "Buzz",
+      "startMs": 25327,
+      "endMs": 25629,
+      "emphasis": false
+    },
+    {
+      "text": "Aldrin",
+      "startMs": 25647,
+      "endMs": 25995,
+      "emphasis": false
+    },
+    {
+      "text": "descendían",
+      "startMs": 26013,
+      "endMs": 26453,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "startMs": 26471,
+      "endMs": 26727,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 26745,
+      "endMs": 27001,
+      "emphasis": false
+    },
+    {
+      "text": "módulo",
+      "startMs": 27019,
+      "endMs": 27367,
+      "emphasis": false
+    },
+    {
+      "text": "lunar",
+      "startMs": 27385,
+      "endMs": 27710,
+      "emphasis": false
+    },
+    {
+      "text": "Águila,",
+      "startMs": 27728,
+      "endMs": 28076,
+      "emphasis": false
+    },
+    {
+      "text": "mientras",
+      "startMs": 28094,
+      "endMs": 28488,
+      "emphasis": false
+    },
+    {
+      "text": "Michael",
+      "startMs": 28506,
+      "endMs": 28877,
+      "emphasis": false
+    },
+    {
+      "text": "Collins",
+      "startMs": 28895,
+      "endMs": 29266,
+      "emphasis": false
+    },
+    {
+      "text": "permanecía",
+      "startMs": 29284,
+      "endMs": 29724,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "startMs": 29742,
+      "endMs": 29998,
+      "emphasis": false
+    },
+    {
+      "text": "órbita",
+      "startMs": 30016,
+      "endMs": 30364,
+      "emphasis": false
+    },
+    {
+      "text": "alrededor",
+      "startMs": 30382,
+      "endMs": 30799,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 30817,
+      "endMs": 31073,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 31091,
+      "endMs": 31347,
+      "emphasis": false
+    },
+    {
+      "text": "Luna.",
+      "startMs": 31365,
+      "endMs": 31667,
+      "emphasis": true
+    },
+    {
+      "text": "Buena",
+      "startMs": 32197,
+      "endMs": 32522,
+      "emphasis": false
+    },
+    {
+      "text": "parte",
+      "startMs": 32540,
+      "endMs": 32865,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 32883,
+      "endMs": 33139,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 33157,
+      "endMs": 33413,
+      "emphasis": false
+    },
+    {
+      "text": "navegación",
+      "startMs": 33431,
+      "endMs": 33871,
+      "emphasis": false
+    },
+    {
+      "text": "dependía",
+      "startMs": 33889,
+      "endMs": 34283,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 34301,
+      "endMs": 34557,
+      "emphasis": false
+    },
+    {
+      "text": "una",
+      "startMs": 34575,
+      "endMs": 34854,
+      "emphasis": false
+    },
+    {
+      "text": "pequeña",
+      "startMs": 34872,
+      "endMs": 35243,
+      "emphasis": false
+    },
+    {
+      "text": "computadora",
+      "startMs": 35261,
+      "endMs": 35724,
+      "emphasis": true
+    },
+    {
+      "text": "diseñada",
+      "startMs": 35742,
+      "endMs": 36136,
+      "emphasis": false
+    },
+    {
+      "text": "específicamente",
+      "startMs": 36154,
+      "endMs": 36709,
+      "emphasis": false
+    },
+    {
+      "text": "para",
+      "startMs": 36727,
+      "endMs": 37029,
+      "emphasis": false
+    },
+    {
+      "text": "las",
+      "startMs": 37047,
+      "endMs": 37326,
+      "emphasis": false
+    },
+    {
+      "text": "misiones",
+      "startMs": 37344,
+      "endMs": 37738,
+      "emphasis": false
+    },
+    {
+      "text": "Apolo.",
+      "startMs": 37756,
+      "endMs": 38081,
+      "emphasis": false
+    },
+    {
+      "text": "Tenía",
+      "startMs": 38611,
+      "endMs": 38936,
+      "emphasis": false
+    },
+    {
+      "text": "apenas",
+      "startMs": 38954,
+      "endMs": 39302,
+      "emphasis": false
+    },
+    {
+      "text": "dos",
+      "startMs": 39320,
+      "endMs": 39599,
+      "emphasis": true
+    },
+    {
+      "text": "mil",
+      "startMs": 39617,
+      "endMs": 39896,
+      "emphasis": false
+    },
+    {
+      "text": "cuarenta",
+      "startMs": 39914,
+      "endMs": 40308,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "startMs": 40326,
+      "endMs": 40559,
+      "emphasis": false
+    },
+    {
+      "text": "ocho",
+      "startMs": 40577,
+      "endMs": 40879,
+      "emphasis": false
+    },
+    {
+      "text": "palabras",
+      "startMs": 40897,
+      "endMs": 41291,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 41309,
+      "endMs": 41565,
+      "emphasis": false
+    },
+    {
+      "text": "memoria",
+      "startMs": 41583,
+      "endMs": 41954,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 41972,
+      "endMs": 42228,
+      "emphasis": false
+    },
+    {
+      "text": "trabajo.",
+      "startMs": 42246,
+      "endMs": 42617,
+      "emphasis": false
+    },
+    {
+      "text": "Una",
+      "startMs": 42967,
+      "endMs": 43246,
+      "emphasis": false
+    },
+    {
+      "text": "cantidad",
+      "startMs": 43264,
+      "endMs": 43658,
+      "emphasis": false
+    },
+    {
+      "text": "diminuta",
+      "startMs": 43676,
+      "endMs": 44070,
+      "emphasis": false
+    },
+    {
+      "text": "para",
+      "startMs": 44088,
+      "endMs": 44390,
+      "emphasis": false
+    },
+    {
+      "text": "los",
+      "startMs": 44408,
+      "endMs": 44687,
+      "emphasis": false
+    },
+    {
+      "text": "estándares",
+      "startMs": 44705,
+      "endMs": 45145,
+      "emphasis": false
+    },
+    {
+      "text": "actuales.",
+      "startMs": 45163,
+      "endMs": 45557,
+      "emphasis": false
+    },
+    {
+      "text": "Aun",
+      "startMs": 46087,
+      "endMs": 46366,
+      "emphasis": false
+    },
+    {
+      "text": "así,",
+      "startMs": 46384,
+      "endMs": 46663,
+      "emphasis": false
+    },
+    {
+      "text": "debía",
+      "startMs": 46681,
+      "endMs": 47006,
+      "emphasis": false
+    },
+    {
+      "text": "procesar",
+      "startMs": 47024,
+      "endMs": 47418,
+      "emphasis": false
+    },
+    {
+      "text": "información",
+      "startMs": 47436,
+      "endMs": 47899,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 47917,
+      "endMs": 48173,
+      "emphasis": false
+    },
+    {
+      "text": "los",
+      "startMs": 48191,
+      "endMs": 48470,
+      "emphasis": false
+    },
+    {
+      "text": "sensores,",
+      "startMs": 48488,
+      "endMs": 48882,
+      "emphasis": false
+    },
+    {
+      "text": "calcular",
+      "startMs": 48900,
+      "endMs": 49294,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 49312,
+      "endMs": 49568,
+      "emphasis": false
+    },
+    {
+      "text": "trayectoria",
+      "startMs": 49586,
+      "endMs": 50049,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "startMs": 50067,
+      "endMs": 50300,
+      "emphasis": false
+    },
+    {
+      "text": "ayudar",
+      "startMs": 50318,
+      "endMs": 50666,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 50684,
+      "endMs": 50917,
+      "emphasis": false
+    },
+    {
+      "text": "controlar",
+      "startMs": 50935,
+      "endMs": 51352,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 51370,
+      "endMs": 51626,
+      "emphasis": false
+    },
+    {
+      "text": "motor",
+      "startMs": 51644,
+      "endMs": 51969,
+      "emphasis": false
+    },
+    {
+      "text": "durante",
+      "startMs": 51987,
+      "endMs": 52358,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 52376,
+      "endMs": 52632,
+      "emphasis": false
+    },
+    {
+      "text": "descenso.",
+      "startMs": 52650,
+      "endMs": 53044,
+      "emphasis": false
+    },
+    {
+      "text": "Pero",
+      "startMs": 53574,
+      "endMs": 53876,
+      "emphasis": false
+    },
+    {
+      "text": "entonces",
+      "startMs": 53894,
+      "endMs": 54288,
+      "emphasis": false
+    },
+    {
+      "text": "apareció",
+      "startMs": 54306,
+      "endMs": 54700,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 54718,
+      "endMs": 54974,
+      "emphasis": false
+    },
+    {
+      "text": "alarma.",
+      "startMs": 54992,
+      "endMs": 55340,
+      "emphasis": false
+    },
+    {
+      "text": "Y",
+      "startMs": 55690,
+      "endMs": 55923,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 55941,
+      "endMs": 56197,
+      "emphasis": false
+    },
+    {
+      "text": "fue",
+      "startMs": 56215,
+      "endMs": 56494,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 56512,
+      "endMs": 56768,
+      "emphasis": false
+    },
+    {
+      "text": "única.",
+      "startMs": 56786,
+      "endMs": 57111,
+      "emphasis": false
+    },
+    {
+      "text": "Durante",
+      "startMs": 57641,
+      "endMs": 58012,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 58030,
+      "endMs": 58286,
+      "emphasis": false
+    },
+    {
+      "text": "descenso",
+      "startMs": 58304,
+      "endMs": 58698,
+      "emphasis": false
+    },
+    {
+      "text": "se",
+      "startMs": 58716,
+      "endMs": 58972,
+      "emphasis": false
+    },
+    {
+      "text": "repitieron",
+      "startMs": 58990,
+      "endMs": 59430,
+      "emphasis": false
+    },
+    {
+      "text": "los",
+      "startMs": 59448,
+      "endMs": 59727,
+      "emphasis": false
+    },
+    {
+      "text": "avisos",
+      "startMs": 59745,
+      "endMs": 60093,
+      "emphasis": false
+    },
+    {
+      "text": "doce",
+      "startMs": 60111,
+      "endMs": 60413,
+      "emphasis": true
+    },
+    {
+      "text": "cero",
+      "startMs": 60431,
+      "endMs": 60733,
+      "emphasis": true
+    },
+    {
+      "text": "dos",
+      "startMs": 60751,
+      "endMs": 61030,
+      "emphasis": true
+    },
+    {
+      "text": "y",
+      "startMs": 61048,
+      "endMs": 61281,
+      "emphasis": false
+    },
+    {
+      "text": "doce",
+      "startMs": 61299,
+      "endMs": 61601,
+      "emphasis": true
+    },
+    {
+      "text": "cero",
+      "startMs": 61619,
+      "endMs": 61921,
+      "emphasis": true
+    },
+    {
+      "text": "uno.",
+      "startMs": 61939,
+      "endMs": 62218,
+      "emphasis": true
+    },
+    {
+      "text": "El",
+      "startMs": 62748,
+      "endMs": 63004,
+      "emphasis": false
+    },
+    {
+      "text": "origen",
+      "startMs": 63022,
+      "endMs": 63370,
+      "emphasis": false
+    },
+    {
+      "text": "del",
+      "startMs": 63388,
+      "endMs": 63667,
+      "emphasis": false
+    },
+    {
+      "text": "problema",
+      "startMs": 63685,
+      "endMs": 64079,
+      "emphasis": false
+    },
+    {
+      "text": "estaba",
+      "startMs": 64097,
+      "endMs": 64445,
+      "emphasis": false
+    },
+    {
+      "text": "relacionado",
+      "startMs": 64463,
+      "endMs": 64926,
+      "emphasis": false
+    },
+    {
+      "text": "con",
+      "startMs": 64944,
+      "endMs": 65223,
+      "emphasis": false
+    },
+    {
+      "text": "otro",
+      "startMs": 65241,
+      "endMs": 65543,
+      "emphasis": false
+    },
+    {
+      "text": "instrumento",
+      "startMs": 65561,
+      "endMs": 66024,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 66042,
+      "endMs": 66298,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 66316,
+      "endMs": 66572,
+      "emphasis": false
+    },
+    {
+      "text": "nave:",
+      "startMs": 66590,
+      "endMs": 66892,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 66910,
+      "endMs": 67166,
+      "emphasis": false
+    },
+    {
+      "text": "radar",
+      "startMs": 67184,
+      "endMs": 67509,
+      "emphasis": true
+    },
+    {
+      "text": "que",
+      "startMs": 67527,
+      "endMs": 67806,
+      "emphasis": false
+    },
+    {
+      "text": "serviría",
+      "startMs": 67824,
+      "endMs": 68218,
+      "emphasis": false
+    },
+    {
+      "text": "para",
+      "startMs": 68236,
+      "endMs": 68538,
+      "emphasis": false
+    },
+    {
+      "text": "encontrarse",
+      "startMs": 68556,
+      "endMs": 69019,
+      "emphasis": false
+    },
+    {
+      "text": "con",
+      "startMs": 69037,
+      "endMs": 69316,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 69334,
+      "endMs": 69590,
+      "emphasis": false
+    },
+    {
+      "text": "módulo",
+      "startMs": 69608,
+      "endMs": 69956,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 69974,
+      "endMs": 70230,
+      "emphasis": false
+    },
+    {
+      "text": "mando",
+      "startMs": 70248,
+      "endMs": 70573,
+      "emphasis": false
+    },
+    {
+      "text": "después",
+      "startMs": 70591,
+      "endMs": 70962,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 70980,
+      "endMs": 71236,
+      "emphasis": false
+    },
+    {
+      "text": "despegar",
+      "startMs": 71254,
+      "endMs": 71648,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 71666,
+      "endMs": 71922,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 71940,
+      "endMs": 72196,
+      "emphasis": false
+    },
+    {
+      "text": "Luna.",
+      "startMs": 72214,
+      "endMs": 72516,
+      "emphasis": true
+    },
+    {
+      "text": "Una",
+      "startMs": 73046,
+      "endMs": 73325,
+      "emphasis": false
+    },
+    {
+      "text": "interacción",
+      "startMs": 73343,
+      "endMs": 73806,
+      "emphasis": false
+    },
+    {
+      "text": "entre",
+      "startMs": 73824,
+      "endMs": 74149,
+      "emphasis": false
+    },
+    {
+      "text": "los",
+      "startMs": 74167,
+      "endMs": 74446,
+      "emphasis": false
+    },
+    {
+      "text": "sistemas",
+      "startMs": 74464,
+      "endMs": 74858,
+      "emphasis": false
+    },
+    {
+      "text": "eléctricos",
+      "startMs": 74876,
+      "endMs": 75316,
+      "emphasis": false
+    },
+    {
+      "text": "provocaba",
+      "startMs": 75334,
+      "endMs": 75751,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 75769,
+      "endMs": 76048,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 76066,
+      "endMs": 76322,
+      "emphasis": false
+    },
+    {
+      "text": "radar",
+      "startMs": 76340,
+      "endMs": 76665,
+      "emphasis": true
+    },
+    {
+      "text": "generara",
+      "startMs": 76683,
+      "endMs": 77077,
+      "emphasis": false
+    },
+    {
+      "text": "solicitudes",
+      "startMs": 77095,
+      "endMs": 77558,
+      "emphasis": false
+    },
+    {
+      "text": "innecesarias,",
+      "startMs": 77576,
+      "endMs": 78062,
+      "emphasis": false
+    },
+    {
+      "text": "consumiendo",
+      "startMs": 78080,
+      "endMs": 78543,
+      "emphasis": false
+    },
+    {
+      "text": "parte",
+      "startMs": 78561,
+      "endMs": 78886,
+      "emphasis": false
+    },
+    {
+      "text": "del",
+      "startMs": 78904,
+      "endMs": 79183,
+      "emphasis": false
+    },
+    {
+      "text": "tiempo",
+      "startMs": 79201,
+      "endMs": 79549,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 79567,
+      "endMs": 79823,
+      "emphasis": false
+    },
+    {
+      "text": "procesamiento",
+      "startMs": 79841,
+      "endMs": 80350,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 80368,
+      "endMs": 80624,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 80642,
+      "endMs": 80898,
+      "emphasis": false
+    },
+    {
+      "text": "computadora.",
+      "startMs": 80916,
+      "endMs": 81379,
+      "emphasis": true
+    },
+    {
+      "text": "El",
+      "startMs": 81909,
+      "endMs": 82165,
+      "emphasis": false
+    },
+    {
+      "text": "sistema",
+      "startMs": 82183,
+      "endMs": 82554,
+      "emphasis": false
+    },
+    {
+      "text": "estaba",
+      "startMs": 82572,
+      "endMs": 82920,
+      "emphasis": false
+    },
+    {
+      "text": "recibiendo",
+      "startMs": 82938,
+      "endMs": 83378,
+      "emphasis": false
+    },
+    {
+      "text": "más",
+      "startMs": 83396,
+      "endMs": 83675,
+      "emphasis": false
+    },
+    {
+      "text": "trabajo",
+      "startMs": 83693,
+      "endMs": 84064,
+      "emphasis": false
+    },
+    {
+      "text": "del",
+      "startMs": 84082,
+      "endMs": 84361,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 84379,
+      "endMs": 84658,
+      "emphasis": false
+    },
+    {
+      "text": "podía",
+      "startMs": 84676,
+      "endMs": 85001,
+      "emphasis": false
+    },
+    {
+      "text": "atender.",
+      "startMs": 85019,
+      "endMs": 85390,
+      "emphasis": false
+    },
+    {
+      "text": "¿Por",
+      "startMs": 85920,
+      "endMs": 86199,
+      "emphasis": false
+    },
+    {
+      "text": "qué",
+      "startMs": 86217,
+      "endMs": 86496,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 86514,
+      "endMs": 86770,
+      "emphasis": false
+    },
+    {
+      "text": "dejó",
+      "startMs": 86788,
+      "endMs": 87090,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 87108,
+      "endMs": 87364,
+      "emphasis": false
+    },
+    {
+      "text": "funcionar?",
+      "startMs": 87382,
+      "endMs": 87799,
+      "emphasis": false
+    },
+    {
+      "text": "La",
+      "startMs": 88849,
+      "endMs": 89105,
+      "emphasis": false
+    },
+    {
+      "text": "respuesta",
+      "startMs": 89123,
+      "endMs": 89540,
+      "emphasis": false
+    },
+    {
+      "text": "estaba",
+      "startMs": 89558,
+      "endMs": 89906,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "startMs": 89924,
+      "endMs": 90180,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 90198,
+      "endMs": 90454,
+      "emphasis": false
+    },
+    {
+      "text": "forma",
+      "startMs": 90472,
+      "endMs": 90797,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "startMs": 90815,
+      "endMs": 91071,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 91089,
+      "endMs": 91368,
+      "emphasis": false
+    },
+    {
+      "text": "había",
+      "startMs": 91386,
+      "endMs": 91711,
+      "emphasis": false
+    },
+    {
+      "text": "sido",
+      "startMs": 91729,
+      "endMs": 92031,
+      "emphasis": false
+    },
+    {
+      "text": "diseñado",
+      "startMs": 92049,
+      "endMs": 92443,
+      "emphasis": false
+    },
+    {
+      "text": "su",
+      "startMs": 92461,
+      "endMs": 92717,
+      "emphasis": false
+    },
+    {
+      "text": "software.",
+      "startMs": 92735,
+      "endMs": 93129,
+      "emphasis": false
+    },
+    {
+      "text": "El",
+      "startMs": 93479,
+      "endMs": 93735,
+      "emphasis": false
+    },
+    {
+      "text": "equipo",
+      "startMs": 93753,
+      "endMs": 94101,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 94119,
+      "endMs": 94375,
+      "emphasis": false
+    },
+    {
+      "text": "desarrollo,",
+      "startMs": 94393,
+      "endMs": 94833,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "startMs": 94851,
+      "endMs": 95107,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 95125,
+      "endMs": 95381,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 95399,
+      "endMs": 95678,
+      "emphasis": false
+    },
+    {
+      "text": "Margaret",
+      "startMs": 95696,
+      "endMs": 96090,
+      "emphasis": false
+    },
+    {
+      "text": "Hamilton",
+      "startMs": 96108,
+      "endMs": 96502,
+      "emphasis": true
+    },
+    {
+      "text": "desempeñó",
+      "startMs": 96520,
+      "endMs": 96937,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "startMs": 96955,
+      "endMs": 97211,
+      "emphasis": false
+    },
+    {
+      "text": "papel",
+      "startMs": 97229,
+      "endMs": 97554,
+      "emphasis": false
+    },
+    {
+      "text": "fundamental,",
+      "startMs": 97572,
+      "endMs": 98035,
+      "emphasis": false
+    },
+    {
+      "text": "había",
+      "startMs": 98053,
+      "endMs": 98378,
+      "emphasis": false
+    },
+    {
+      "text": "previsto",
+      "startMs": 98396,
+      "endMs": 98790,
+      "emphasis": false
+    },
+    {
+      "text": "mecanismos",
+      "startMs": 98808,
+      "endMs": 99248,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 99266,
+      "endMs": 99522,
+      "emphasis": false
+    },
+    {
+      "text": "recuperación",
+      "startMs": 99540,
+      "endMs": 100026,
+      "emphasis": true
+    },
+    {
+      "text": "ante",
+      "startMs": 100044,
+      "endMs": 100346,
+      "emphasis": false
+    },
+    {
+      "text": "errores.",
+      "startMs": 100364,
+      "endMs": 100735,
+      "emphasis": false
+    },
+    {
+      "text": "La",
+      "startMs": 101265,
+      "endMs": 101521,
+      "emphasis": false
+    },
+    {
+      "text": "computadora",
+      "startMs": 101539,
+      "endMs": 102002,
+      "emphasis": true
+    },
+    {
+      "text": "asignaba",
+      "startMs": 102020,
+      "endMs": 102414,
+      "emphasis": false
+    },
+    {
+      "text": "prioridades",
+      "startMs": 102432,
+      "endMs": 102895,
+      "emphasis": true
+    },
+    {
+      "text": "a",
+      "startMs": 102913,
+      "endMs": 103146,
+      "emphasis": false
+    },
+    {
+      "text": "sus",
+      "startMs": 103164,
+      "endMs": 103443,
+      "emphasis": false
+    },
+    {
+      "text": "tareas.",
+      "startMs": 103461,
+      "endMs": 103809,
+      "emphasis": false
+    },
+    {
+      "text": "Algunas",
+      "startMs": 104159,
+      "endMs": 104530,
+      "emphasis": false
+    },
+    {
+      "text": "podían",
+      "startMs": 104548,
+      "endMs": 104896,
+      "emphasis": false
+    },
+    {
+      "text": "esperar.",
+      "startMs": 104914,
+      "endMs": 105285,
+      "emphasis": false
+    },
+    {
+      "text": "Otras",
+      "startMs": 105635,
+      "endMs": 105960,
+      "emphasis": false
+    },
+    {
+      "text": "eran",
+      "startMs": 105978,
+      "endMs": 106280,
+      "emphasis": false
+    },
+    {
+      "text": "indispensables",
+      "startMs": 106298,
+      "endMs": 106830,
+      "emphasis": false
+    },
+    {
+      "text": "para",
+      "startMs": 106848,
+      "endMs": 107150,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 107168,
+      "endMs": 107424,
+      "emphasis": false
+    },
+    {
+      "text": "supervivencia",
+      "startMs": 107442,
+      "endMs": 107951,
+      "emphasis": true
+    },
+    {
+      "text": "de",
+      "startMs": 107969,
+      "endMs": 108225,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 108243,
+      "endMs": 108499,
+      "emphasis": false
+    },
+    {
+      "text": "tripulación.",
+      "startMs": 108517,
+      "endMs": 108980,
+      "emphasis": false
+    },
+    {
+      "text": "Al",
+      "startMs": 109510,
+      "endMs": 109766,
+      "emphasis": false
+    },
+    {
+      "text": "detectar",
+      "startMs": 109784,
+      "endMs": 110178,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 110196,
+      "endMs": 110452,
+      "emphasis": false
+    },
+    {
+      "text": "sobrecarga,",
+      "startMs": 110470,
+      "endMs": 110910,
+      "emphasis": true
+    },
+    {
+      "text": "el",
+      "startMs": 110928,
+      "endMs": 111184,
+      "emphasis": false
+    },
+    {
+      "text": "sistema",
+      "startMs": 111202,
+      "endMs": 111573,
+      "emphasis": false
+    },
+    {
+      "text": "podía",
+      "startMs": 111591,
+      "endMs": 111916,
+      "emphasis": false
+    },
+    {
+      "text": "reiniciar",
+      "startMs": 111934,
+      "endMs": 112351,
+      "emphasis": false
+    },
+    {
+      "text": "su",
+      "startMs": 112369,
+      "endMs": 112625,
+      "emphasis": false
+    },
+    {
+      "text": "ejecución,",
+      "startMs": 112643,
+      "endMs": 113060,
+      "emphasis": false
+    },
+    {
+      "text": "abandonar",
+      "startMs": 113078,
+      "endMs": 113495,
+      "emphasis": false
+    },
+    {
+      "text": "trabajo",
+      "startMs": 113513,
+      "endMs": 113884,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 113902,
+      "endMs": 114158,
+      "emphasis": false
+    },
+    {
+      "text": "esencial",
+      "startMs": 114176,
+      "endMs": 114570,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "startMs": 114588,
+      "endMs": 114821,
+      "emphasis": false
+    },
+    {
+      "text": "recuperar",
+      "startMs": 114839,
+      "endMs": 115256,
+      "emphasis": false
+    },
+    {
+      "text": "las",
+      "startMs": 115274,
+      "endMs": 115553,
+      "emphasis": false
+    },
+    {
+      "text": "tareas",
+      "startMs": 115571,
+      "endMs": 115919,
+      "emphasis": false
+    },
+    {
+      "text": "críticas",
+      "startMs": 115937,
+      "endMs": 116331,
+      "emphasis": false
+    },
+    {
+      "text": "para",
+      "startMs": 116349,
+      "endMs": 116651,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 116669,
+      "endMs": 116925,
+      "emphasis": false
+    },
+    {
+      "text": "descenso.",
+      "startMs": 116943,
+      "endMs": 117337,
+      "emphasis": false
+    },
+    {
+      "text": "En",
+      "startMs": 117867,
+      "endMs": 118123,
+      "emphasis": false
+    },
+    {
+      "text": "Houston,",
+      "startMs": 118141,
+      "endMs": 118512,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 118530,
+      "endMs": 118786,
+      "emphasis": false
+    },
+    {
+      "text": "equipo",
+      "startMs": 118804,
+      "endMs": 119152,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 119170,
+      "endMs": 119426,
+      "emphasis": false
+    },
+    {
+      "text": "control",
+      "startMs": 119444,
+      "endMs": 119815,
+      "emphasis": false
+    },
+    {
+      "text": "evaluó",
+      "startMs": 119833,
+      "endMs": 120181,
+      "emphasis": false
+    },
+    {
+      "text": "las",
+      "startMs": 120199,
+      "endMs": 120478,
+      "emphasis": false
+    },
+    {
+      "text": "alarmas.",
+      "startMs": 120496,
+      "endMs": 120867,
+      "emphasis": true
+    },
+    {
+      "text": "Con",
+      "startMs": 121217,
+      "endMs": 121496,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 121514,
+      "endMs": 121770,
+      "emphasis": false
+    },
+    {
+      "text": "ayuda",
+      "startMs": 121788,
+      "endMs": 122113,
+      "emphasis": false
+    },
+    {
+      "text": "del",
+      "startMs": 122131,
+      "endMs": 122410,
+      "emphasis": false
+    },
+    {
+      "text": "especialista",
+      "startMs": 122428,
+      "endMs": 122914,
+      "emphasis": false
+    },
+    {
+      "text": "Jack",
+      "startMs": 122932,
+      "endMs": 123234,
+      "emphasis": false
+    },
+    {
+      "text": "Garman,",
+      "startMs": 123252,
+      "endMs": 123600,
+      "emphasis": true
+    },
+    {
+      "text": "el",
+      "startMs": 123618,
+      "endMs": 123874,
+      "emphasis": false
+    },
+    {
+      "text": "responsable",
+      "startMs": 123892,
+      "endMs": 124355,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 124373,
+      "endMs": 124629,
+      "emphasis": false
+    },
+    {
+      "text": "guiado",
+      "startMs": 124647,
+      "endMs": 124995,
+      "emphasis": false
+    },
+    {
+      "text": "Steve",
+      "startMs": 125013,
+      "endMs": 125338,
+      "emphasis": false
+    },
+    {
+      "text": "Bales",
+      "startMs": 125356,
+      "endMs": 125681,
+      "emphasis": true
+    },
+    {
+      "text": "recomendó",
+      "startMs": 125699,
+      "endMs": 126116,
+      "emphasis": false
+    },
+    {
+      "text": "continuar.",
+      "startMs": 126134,
+      "endMs": 126551,
+      "emphasis": false
+    },
+    {
+      "text": "La",
+      "startMs": 127081,
+      "endMs": 127337,
+      "emphasis": false
+    },
+    {
+      "text": "misión",
+      "startMs": 127355,
+      "endMs": 127703,
+      "emphasis": false
+    },
+    {
+      "text": "todavía",
+      "startMs": 127721,
+      "endMs": 128092,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 128110,
+      "endMs": 128366,
+      "emphasis": false
+    },
+    {
+      "text": "estaba",
+      "startMs": 128384,
+      "endMs": 128732,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 128750,
+      "endMs": 128983,
+      "emphasis": false
+    },
+    {
+      "text": "salvo.",
+      "startMs": 129001,
+      "endMs": 129326,
+      "emphasis": false
+    },
+    {
+      "text": "Armstrong",
+      "startMs": 129856,
+      "endMs": 130273,
+      "emphasis": true
+    },
+    {
+      "text": "observó",
+      "startMs": 130291,
+      "endMs": 130662,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 130680,
+      "endMs": 130959,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 130977,
+      "endMs": 131233,
+      "emphasis": false
+    },
+    {
+      "text": "zona",
+      "startMs": 131251,
+      "endMs": 131553,
+      "emphasis": false
+    },
+    {
+      "text": "hacia",
+      "startMs": 131571,
+      "endMs": 131896,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 131914,
+      "endMs": 132170,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 132188,
+      "endMs": 132467,
+      "emphasis": false
+    },
+    {
+      "text": "se",
+      "startMs": 132485,
+      "endMs": 132741,
+      "emphasis": false
+    },
+    {
+      "text": "dirigían",
+      "startMs": 132759,
+      "endMs": 133153,
+      "emphasis": false
+    },
+    {
+      "text": "tenía",
+      "startMs": 133171,
+      "endMs": 133496,
+      "emphasis": false
+    },
+    {
+      "text": "cráteres",
+      "startMs": 133514,
+      "endMs": 133908,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "startMs": 133926,
+      "endMs": 134159,
+      "emphasis": false
+    },
+    {
+      "text": "rocas.",
+      "startMs": 134177,
+      "endMs": 134502,
+      "emphasis": false
+    },
+    {
+      "text": "Tomó",
+      "startMs": 134852,
+      "endMs": 135154,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 135172,
+      "endMs": 135428,
+      "emphasis": false
+    },
+    {
+      "text": "control",
+      "startMs": 135446,
+      "endMs": 135817,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 135835,
+      "endMs": 136091,
+      "emphasis": false
+    },
+    {
+      "text": "parte",
+      "startMs": 136109,
+      "endMs": 136434,
+      "emphasis": false
+    },
+    {
+      "text": "del",
+      "startMs": 136452,
+      "endMs": 136731,
+      "emphasis": false
+    },
+    {
+      "text": "descenso",
+      "startMs": 136749,
+      "endMs": 137143,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "startMs": 137161,
+      "endMs": 137394,
+      "emphasis": false
+    },
+    {
+      "text": "buscó",
+      "startMs": 137412,
+      "endMs": 137737,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "startMs": 137755,
+      "endMs": 138011,
+      "emphasis": false
+    },
+    {
+      "text": "lugar",
+      "startMs": 138029,
+      "endMs": 138354,
+      "emphasis": false
+    },
+    {
+      "text": "más",
+      "startMs": 138372,
+      "endMs": 138651,
+      "emphasis": false
+    },
+    {
+      "text": "adecuado.",
+      "startMs": 138669,
+      "endMs": 139063,
+      "emphasis": false
+    },
+    {
+      "text": "Finalmente,",
+      "startMs": 139593,
+      "endMs": 140033,
+      "emphasis": false
+    },
+    {
+      "text": "el",
+      "startMs": 140051,
+      "endMs": 140307,
+      "emphasis": false
+    },
+    {
+      "text": "Águila",
+      "startMs": 140325,
+      "endMs": 140673,
+      "emphasis": false
+    },
+    {
+      "text": "se",
+      "startMs": 140691,
+      "endMs": 140947,
+      "emphasis": false
+    },
+    {
+      "text": "posó",
+      "startMs": 140965,
+      "endMs": 141267,
+      "emphasis": false
+    },
+    {
+      "text": "sobre",
+      "startMs": 141285,
+      "endMs": 141610,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 141628,
+      "endMs": 141884,
+      "emphasis": false
+    },
+    {
+      "text": "superficie",
+      "startMs": 141902,
+      "endMs": 142342,
+      "emphasis": false
+    },
+    {
+      "text": "lunar.",
+      "startMs": 142360,
+      "endMs": 142685,
+      "emphasis": false
+    },
+    {
+      "text": "La",
+      "startMs": 143735,
+      "endMs": 143991,
+      "emphasis": false
+    },
+    {
+      "text": "humanidad",
+      "startMs": 144009,
+      "endMs": 144426,
+      "emphasis": false
+    },
+    {
+      "text": "acababa",
+      "startMs": 144444,
+      "endMs": 144815,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 144833,
+      "endMs": 145089,
+      "emphasis": false
+    },
+    {
+      "text": "llegar",
+      "startMs": 145107,
+      "endMs": 145455,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 145473,
+      "endMs": 145706,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 145724,
+      "endMs": 145980,
+      "emphasis": false
+    },
+    {
+      "text": "Luna.",
+      "startMs": 145998,
+      "endMs": 146300,
+      "emphasis": true
+    },
+    {
+      "text": "Pero",
+      "startMs": 146650,
+      "endMs": 146952,
+      "emphasis": false
+    },
+    {
+      "text": "detrás",
+      "startMs": 146970,
+      "endMs": 147318,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 147336,
+      "endMs": 147592,
+      "emphasis": false
+    },
+    {
+      "text": "aquella",
+      "startMs": 147610,
+      "endMs": 147981,
+      "emphasis": false
+    },
+    {
+      "text": "hazaña",
+      "startMs": 147999,
+      "endMs": 148347,
+      "emphasis": false
+    },
+    {
+      "text": "había",
+      "startMs": 148365,
+      "endMs": 148690,
+      "emphasis": false
+    },
+    {
+      "text": "mucho",
+      "startMs": 148708,
+      "endMs": 149033,
+      "emphasis": false
+    },
+    {
+      "text": "más",
+      "startMs": 149051,
+      "endMs": 149330,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 149348,
+      "endMs": 149627,
+      "emphasis": false
+    },
+    {
+      "text": "cohetes,",
+      "startMs": 149645,
+      "endMs": 150016,
+      "emphasis": false
+    },
+    {
+      "text": "astronautas",
+      "startMs": 150034,
+      "endMs": 150497,
+      "emphasis": false
+    },
+    {
+      "text": "y",
+      "startMs": 150515,
+      "endMs": 150748,
+      "emphasis": false
+    },
+    {
+      "text": "cálculos",
+      "startMs": 150766,
+      "endMs": 151160,
+      "emphasis": false
+    },
+    {
+      "text": "matemáticos.",
+      "startMs": 151178,
+      "endMs": 151641,
+      "emphasis": false
+    },
+    {
+      "text": "Había",
+      "startMs": 152171,
+      "endMs": 152496,
+      "emphasis": false
+    },
+    {
+      "text": "personas",
+      "startMs": 152514,
+      "endMs": 152908,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 152926,
+      "endMs": 153205,
+      "emphasis": false
+    },
+    {
+      "text": "habían",
+      "startMs": 153223,
+      "endMs": 153571,
+      "emphasis": false
+    },
+    {
+      "text": "diseñado",
+      "startMs": 153589,
+      "endMs": 153983,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "startMs": 154001,
+      "endMs": 154257,
+      "emphasis": false
+    },
+    {
+      "text": "sistema",
+      "startMs": 154275,
+      "endMs": 154646,
+      "emphasis": false
+    },
+    {
+      "text": "capaz",
+      "startMs": 154664,
+      "endMs": 154989,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 155007,
+      "endMs": 155263,
+      "emphasis": false
+    },
+    {
+      "text": "recuperarse",
+      "startMs": 155281,
+      "endMs": 155744,
+      "emphasis": false
+    },
+    {
+      "text": "cuando",
+      "startMs": 155762,
+      "endMs": 156110,
+      "emphasis": false
+    },
+    {
+      "text": "algo",
+      "startMs": 156128,
+      "endMs": 156430,
+      "emphasis": false
+    },
+    {
+      "text": "salía",
+      "startMs": 156448,
+      "endMs": 156773,
+      "emphasis": false
+    },
+    {
+      "text": "mal.",
+      "startMs": 156791,
+      "endMs": 157070,
+      "emphasis": false
+    },
+    {
+      "text": "Y",
+      "startMs": 157600,
+      "endMs": 157833,
+      "emphasis": false
+    },
+    {
+      "text": "aquel",
+      "startMs": 157851,
+      "endMs": 158176,
+      "emphasis": false
+    },
+    {
+      "text": "día,",
+      "startMs": 158194,
+      "endMs": 158473,
+      "emphasis": false
+    },
+    {
+      "text": "una",
+      "startMs": 158491,
+      "endMs": 158770,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 158788,
+      "endMs": 159044,
+      "emphasis": false
+    },
+    {
+      "text": "las",
+      "startMs": 159062,
+      "endMs": 159341,
+      "emphasis": false
+    },
+    {
+      "text": "máquinas",
+      "startMs": 159359,
+      "endMs": 159753,
+      "emphasis": false
+    },
+    {
+      "text": "más",
+      "startMs": 159771,
+      "endMs": 160050,
+      "emphasis": false
+    },
+    {
+      "text": "importantes",
+      "startMs": 160068,
+      "endMs": 160531,
+      "emphasis": false
+    },
+    {
+      "text": "de",
+      "startMs": 160549,
+      "endMs": 160805,
+      "emphasis": false
+    },
+    {
+      "text": "la",
+      "startMs": 160823,
+      "endMs": 161079,
+      "emphasis": false
+    },
+    {
+      "text": "historia",
+      "startMs": 161097,
+      "endMs": 161491,
+      "emphasis": false
+    },
+    {
+      "text": "demostró",
+      "startMs": 161509,
+      "endMs": 161903,
+      "emphasis": false
+    },
+    {
+      "text": "que",
+      "startMs": 161921,
+      "endMs": 162200,
+      "emphasis": false
+    },
+    {
+      "text": "un",
+      "startMs": 162218,
+      "endMs": 162474,
+      "emphasis": false
+    },
+    {
+      "text": "buen",
+      "startMs": 162492,
+      "endMs": 162794,
+      "emphasis": false
+    },
+    {
+      "text": "diseño",
+      "startMs": 162812,
+      "endMs": 163160,
+      "emphasis": false
+    },
+    {
+      "text": "no",
+      "startMs": 163178,
+      "endMs": 163434,
+      "emphasis": false
+    },
+    {
+      "text": "consiste",
+      "startMs": 163452,
+      "endMs": 163846,
+      "emphasis": false
+    },
+    {
+      "text": "únicamente",
+      "startMs": 163864,
+      "endMs": 164304,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "startMs": 164322,
+      "endMs": 164578,
+      "emphasis": false
+    },
+    {
+      "text": "evitar",
+      "startMs": 164596,
+      "endMs": 164944,
+      "emphasis": false
+    },
+    {
+      "text": "los",
+      "startMs": 164962,
+      "endMs": 165241,
+      "emphasis": false
+    },
+    {
+      "text": "errores,",
+      "startMs": 165259,
+      "endMs": 165630,
+      "emphasis": false
+    },
+    {
+      "text": "sino",
+      "startMs": 165648,
+      "endMs": 165950,
+      "emphasis": false
+    },
+    {
+      "text": "también",
+      "startMs": 165968,
+      "endMs": 166339,
+      "emphasis": false
+    },
+    {
+      "text": "en",
+      "startMs": 166357,
+      "endMs": 166613,
+      "emphasis": false
+    },
+    {
+      "text": "saber",
+      "startMs": 166631,
+      "endMs": 166956,
+      "emphasis": false
+    },
+    {
+      "text": "cómo",
+      "startMs": 166974,
+      "endMs": 167276,
+      "emphasis": false
+    },
+    {
+      "text": "sobrevivir",
+      "startMs": 167294,
+      "endMs": 167734,
+      "emphasis": false
+    },
+    {
+      "text": "a",
+      "startMs": 167752,
+      "endMs": 167985,
+      "emphasis": false
+    },
+    {
+      "text": "ellos.",
+      "startMs": 168003,
+      "endMs": 168328,
+      "emphasis": false
+    }
+  ]
+}

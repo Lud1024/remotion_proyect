@@ -21,3 +21,7 @@ Ver [manual de estilo](docs/estilo.md).
 ## Episodio 002 — La medusa que desafía al envejecimiento
 
 `main` conserva Alejandria y Medusa. El MP3 original del episodio 002 ya está incluido en `public/audio/medusa/narration.mp3`. Luego ejecutar `npm ci`, `npm run qa:medusa` y `npm run dev`; seleccionar Medusa. Exportar con `npm run render:medusa`. Para una vista visual sin MP3, desactivar `withAudio` en Studio. Las marcas de subtítulos se han refinado mediante alineación acústica local; la dirección visual usa el reloj del MP3 y revelaciones progresivas. La revisión audiovisual y la verificación fonética manual siguen pendientes. Consultar `docs/medusa.md`.
+
+## Episodio 003 — Apolo 11
+
+Borrador en la rama `ciencia-y-datos-episodio-003`. `npm run qa:apollo` y `npm run dev`, composición Apollo11. Guion en `docs/apollo-guion.txt`. Narración pendiente; tiempos provisionales y audio desactivado. Ver `docs/apollo.md`.
